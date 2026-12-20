@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **新版 V6 已推出！** 全新介面，新增圖片微平移、9:16 直式、字幕自動換行與影片縮圖等功能，並可開啟 V5 專案檔。
+> 👉 [下載最新版](https://github.com/kentxchang-goedutw/Pic2Video_tools_V6/releases/latest)　｜　[查看新版說明](https://github.com/kentxchang-goedutw/Pic2Video_tools_V6)
+
 # 多功能圖片影音製作器 V5.3
 
 [![License](https://img.shields.io/badge/License-LGPL%20%2F%20GPL-blue)](LICENSE)
